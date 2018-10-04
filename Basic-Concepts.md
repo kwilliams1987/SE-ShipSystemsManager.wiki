@@ -48,3 +48,4 @@ This state is not tested for in worlds where Air Tightness is disabled.
 - If the `battle` command is issued to the Ship State Manager, it will apply this state to every block with a function on the current grid, as well as all lights.
 5. Low Power
 - Activated if the average remaining power in all discharging batteries on the current Grid drops below 10%.
+- Has no effect if there are no batteries present.
