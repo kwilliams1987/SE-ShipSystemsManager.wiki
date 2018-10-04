@@ -21,6 +21,8 @@ When a Light Block isn't assigned the `warnlight` function, it will be turned of
   - When a decompression state is detected, this door will be closed and disabled.
 - `security`: Applies to **Doors**
   - When an intruder or battle stations state is detected, these doors will be closed.
+- `siren`: Applies to **Sound Blocks**
+  - When a state is detected which supports it, these blocks will play an appropriate sound.
 - `doorsign`: Applies to **LCD Displays**
   - These are the corner/flat LCD panels normally placed above doors. When an alert state is detected, a short text representation will be displayed.
 - `battle`: Applies to **LCD Displays**
