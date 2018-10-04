@@ -29,6 +29,8 @@ When a Light Block isn't assigned the `warnlight` function, it will be turned of
   - Similar to `battle` but also displays a graphic during any state which supports it.
 - `warnlight`: Applies to **Lights**
   - These lights will remain active during an alert state, and their color and blink patterns will adjust to match the most severe state.
+- `emergency`: Applies to any **Lights**, **Assemblers** and **Refineries**
+  - These blocks will remain active during a low-power state, all others will be temporarily disabled.
 
 # State Priorities
 These are flags assigned to a block to announce to the block styler what condition the current block is in.
