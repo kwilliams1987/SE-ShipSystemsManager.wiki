@@ -46,3 +46,5 @@ This state is not tested for in worlds where Air Tightness is disabled.
 - The block is in a zone which contains has a sensor or turret which has detected a hostile entity.
 4. Battle Stations
 - If the `battle` command is issued to the Ship State Manager, it will apply this state to every block with a function on the current grid, as well as all lights.
+5. Low Power
+- Activated if the average remaining power in all discharging batteries on the current Grid drops below 10%.
