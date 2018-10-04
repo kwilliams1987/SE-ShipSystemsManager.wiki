@@ -13,3 +13,5 @@ Intelligently swaps the state, depending on it's current value.
 
 ## Usage
 Create a button or hotkey binding and assign it the "Run..." option for the SSM programmable block, then enter the command as needed above.
+
+Note that due to the way the state polling works, there may be a short delay before your state takes effect.
