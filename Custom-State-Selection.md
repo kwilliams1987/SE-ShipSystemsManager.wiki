@@ -16,7 +16,7 @@ Create a button or hotkey binding and assign it the "Run..." option for the SSM 
 
 Note that due to the way the state polling works, there may be a short delay before your state takes effect.
 
-## Supported states.
+## Supported states
 
 ### Battle Stations `battle`
 
