@@ -1,6 +1,8 @@
 # Preamble
 This code is still very much a work in progress. I'll try to make it as stable as possible, but accidents happen. :(
 
+Performance is still not optimized and I cannot guarantee how well the script works on very large grids until I've built a ship big enough to test it on.
+
 # Setup
 The simplest setup for this script is to add it to a programmable block and click Run.
 
