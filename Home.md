@@ -14,3 +14,6 @@ Next you will need to assign Zones and Functions to all the blocks you want the 
 If you're a C# developer and have some ideas for enhancements, please feel free to fork the project and submit Pull requests.
 
 I can't garantee how fast I review them, but will try my best.
+
+## Test Map
+This Workshop item contains several items which can be interacted with to interface with the script: [ShipSystemsManager Test Map](https://steamcommunity.com/sharedfiles/filedetails/?id=1541443254)
